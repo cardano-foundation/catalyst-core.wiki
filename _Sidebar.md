@@ -1,1 +1,1 @@
-Catalyst Core Wiki
+# Catalyst Core Wiki
