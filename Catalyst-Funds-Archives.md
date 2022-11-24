@@ -1,3 +1,1 @@
-# Catalyst Funds Archives
-
 TODO
