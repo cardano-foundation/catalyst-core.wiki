@@ -1,3 +1,4 @@
+To view, any SQLite browser can be used. A popular open-source and free tool that supports most operating systems is [DB Browser for SQLite](https://sqlitebrowser.org/).
 
 | Fund Title | IPFS Url	|
 |---	     |---	    |
