@@ -6,7 +6,7 @@ PDFs are created and hosted by IOG. Data tables are distributed copies of the da
 
 Here’s why you might choose each:
  - PDF: learn fund winners and high level voting stats
- - Tables: query data to answer a question
+ - Database: query data to answer a question
  - Archives: e2e audit of vote / tally integrity
 
 Check out the tutorials below the table for more information on using each kind of data source.
@@ -14,7 +14,7 @@ Check out the tutorials below the table for more information on using each kind 
 - [Voting Event Data](#voting-event-data)
 - [Tutorials](#tutorials)
   - [PDF](#pdf)
-  - [Table](#table)
+  - [Database](#database)
   - [Archives](#archives)
 
 ## Voting Event Data
@@ -29,15 +29,15 @@ Check out the tutorials below the table for more information on using each kind 
 
 This is your best starting point for reviewing outcomes in each event. The searchable PDF presents voting data and funding results for every proposal, segmented by challenge. See the PDF cover page for additional details on how to use.
 
-### Table
+### Database
 
-Want to interrogate the voting results with custom queries to answer a question, or visualize in a new way? Download a copy of the data used to construct the results PDF, and go nuts!
+Want to interrogate the voting results with custom queries to answer a question or visualize in a new way? Download a copy of the data used to construct the results PDF, and go nuts!
 
 To view, any SQLite browser can be used. A popular open-source and free tool that supports most operating systems is [DB Browser for SQLite](https://sqlitebrowser.org/).
 
 ### Archives
 
-Follow these detailed instructions to perform an end to end audit of a voting event. This guide will help you...
+Follow these detailed instructions to perform an end-to-end audit of a voting event. This guide will help you...
 * Set up the right tools on your machine
 * Download raw archives of block0, proposal details, and voting transactions
 * Use checksum / hash to verify correct versions of all data
