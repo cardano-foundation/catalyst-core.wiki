@@ -8,7 +8,7 @@ To view, any SQLite browser can be used. A popular open-source and free tool tha
 
 ## Voting Event Data
 
-TODO: Add column for data extracted from follower node - https://input-output.atlassian.net/browse/NPG-3694
+TODO: Add column for data extracted from follower node + block0 - https://input-output.atlassian.net/browse/NPG-3694
 (AFAIK the sqlite link below is just vit-ss data)
 
 | Fund Title | Database | Voting Results |
